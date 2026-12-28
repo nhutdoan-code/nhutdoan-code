@@ -1,0 +1,14 @@
+{
+  "name": "Nhựt Đoàn",
+  "role": "Lập trình viên Java, C# và React",
+  "accent": "#3fb950",
+  "stack": ["Java", "C#", "React", "MariaDB", "Figma", "VS Code"],
+  "projects": [],
+  "links": {
+    "Email": "nhutdoan2005@gmail.com",
+    "LinkedIn": "",
+    "Facebook": "",
+    "Website": ""
+  },
+  "snake": true
+}
