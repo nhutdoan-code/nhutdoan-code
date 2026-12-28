@@ -42,11 +42,8 @@ Dự án giải quyết việc gì, cho ai. Phần bạn tự làm là gì.
 
 ===== HẾT LIÊN HỆ ===== -->
 
-<!-- ===== RẮN ĂN ĐÓNG GÓP: chạy workflow snake.yml xong mới xóa dòng này và dòng "HẾT RẮN" =====
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nhutdoan-code/nhutdoan-code/output/snake-dark.svg" />
   <img alt="Biểu đồ đóng góp dạng rắn săn mồi" src="https://raw.githubusercontent.com/nhutdoan-code/nhutdoan-code/output/snake.svg" />
 </picture>
 
-===== HẾT RẮN ===== -->
