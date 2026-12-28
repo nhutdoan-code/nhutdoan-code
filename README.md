@@ -12,7 +12,7 @@ Java · C# · React · MariaDB · Figma · VS Code
 
 ## Liên hệ
 
-Email: [EMAIL-CUA-BAN](mailto:nhutdoan2005@gmail.com)
+Email: [nhutdoan2005@gmail.com](mailto:nhutdoan2005@gmail.com)
 
 <div align="center">
 
