@@ -1,24 +1,30 @@
 <div align="center">
 
-# Xin chào, mình là Nhựt Đoàn 👋
+<!-- File này được build_profile.py tạo tự động. Muốn đổi nội dung, sửa profile.json. -->
 
-**Lập trình viên Java, C# và React**
+<img src="./assets/banner.svg" width="100%" alt="Nhựt Đoàn, Lập trình viên Java, C# và React" />
 
-<img src="https://skillicons.dev/icons?i=java,cs,react,figma,vscode" alt="Java, C#, React, Figma, VS Code" />
+<img src="./assets/log.svg" width="100%" alt="Commit gần đây" />
 
-Java · C# · React · MariaDB · Figma · VS Code
+<img src="./assets/stack.svg" width="100%" alt="Công nghệ: Java, C#, React, MariaDB, Figma, VS Code" />
 
-</div>
+<img src="./assets/stats.svg" width="49%" alt="Thống kê GitHub" />
+<img src="./assets/languages.svg" width="49%" alt="Ngôn ngữ lập trình" />
 
-## Liên hệ
+<img src="./assets/activity.svg" width="100%" alt="Hoạt động trong một năm" />
 
-Email: [nhutdoan2005@gmail.com](mailto:nhutdoan2005@gmail.com)
+<img src="./assets/projects.svg" width="100%" alt="Dự án" />
 
-<div align="center">
+<a href="https://github.com/nhutdoan-code/LUCENT-GAME3D"><img src="./assets/project-1.svg" width="49%" alt="LUCENT-GAME3D" /></a>
+<a href="https://github.com/nhutdoan-code/Personal-Digital-Workspace"><img src="./assets/project-2.svg" width="49%" alt="Personal-Digital-Workspace" /></a>
+<a href="https://github.com/nhutdoan-code/WWW_PHONENEST"><img src="./assets/project-3.svg" width="49%" alt="WWW_PHONENEST" /></a>
+<a href="https://github.com/nhutdoan-code/ZENITH"><img src="./assets/project-4.svg" width="49%" alt="ZENITH" /></a>
+
+<a href="mailto:nhutdoan2005@gmail.com"><img src="./assets/link-1.svg" height="44" alt="Email" /></a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nhutdoan-code/nhutdoan-code/output/snake-dark.svg" />
-  <img alt="Biểu đồ đóng góp dạng rắn săn mồi" src="https://raw.githubusercontent.com/nhutdoan-code/nhutdoan-code/output/snake.svg" />
+  <img src="https://raw.githubusercontent.com/nhutdoan-code/nhutdoan-code/output/snake.svg" width="100%" alt="Rắn ăn ô đóng góp" />
 </picture>
 
 </div>
