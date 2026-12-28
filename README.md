@@ -20,27 +20,22 @@
 | Thiết kế | Figma |
 | Trình soạn thảo | Visual Studio Code |
 
-<!-- ===== DỰ ÁN: điền thông tin thật, rồi xóa dòng này và dòng "HẾT DỰ ÁN" để hiện ra =====
-
 ## Dự án nổi bật
 
 ### [Tên dự án 1](https://github.com/nhutdoan-code/LUCENT-GAME3D)
 Dự án giải quyết việc gì, cho ai. Phần bạn tự làm là gì.
 `Java` `MariaDB`
 
-### [Tên dự án 2](https://github.com/nhutdoan-code/TEN-REPO)
+### [Tên dự án 2](https://github.com/nhutdoan-code/ZENITH)
 Dự án giải quyết việc gì, cho ai. Phần bạn tự làm là gì.
 `React` `Figma`
 
-===== HẾT DỰ ÁN ===== -->
-
-<!-- ===== LIÊN HỆ: điền link thật, rồi xóa dòng này và dòng "HẾT LIÊN HỆ" để hiện ra =====
-
+### [Tên dự án 3](https://github.com/nhutdoan-code/Personal-Digital-Workspace)
+Dự án giải quyết việc gì, cho ai. Phần bạn tự làm là gì.
+`React` `Figma`
 ## Liên hệ
 
-[Email](mailto:nhutdoan2005@gmail.com) · [LinkedIn](https://www.linkedin.com/in/TEN-CUA-BAN)
-
-===== HẾT LIÊN HỆ ===== -->
+[Email](mailto:nhutdoan2005@gmail.com) 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nhutdoan-code/nhutdoan-code/output/snake-dark.svg" />
